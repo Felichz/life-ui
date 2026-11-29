@@ -31,8 +31,11 @@ jobs:
         with:
           node-version: 20
           cache: npm
-      - uses: cypress-io/github-action@v6
-        with:
-          build: npm run build
-          start: npm run preview
-          wait-on: "http://localhost:5174"
+      - run: npm ci
+      - run: npm run build
+      - name: Serve the build
+        run: |
+          nohup npm run preview -- --host 127.0.0.1 > preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:5174 > /dev/null && exit 0; sleep 1; done
+          cat preview.log; exit 1
+      - run: npx cypress run --config baseUrl=http://127.0.0.1:5174

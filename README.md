@@ -112,7 +112,7 @@ Keyboard: `Ctrl/⌘ K` command palette · `Ctrl/⌘ B` show or hide the panel ·
 
 ## Testing
 
-450 Jest tests across 31 suites, plus 6 Cypress end-to-end tests.
+434 Jest tests across 34 suites, plus 6 Cypress end-to-end tests.
 
 - **Core** ([`src/system/__tests__`](src/system/__tests__)): unit tests for the managers and persistence (including migrations and import), plus integration tests for starting a day, the library, planning, and the closing flow.
 - **UI** ([`src/app/__tests__`](src/app/__tests__)): view-logic tests, i18n key and placeholder parity, and flow tests that render the real app against a real `SystemCore`: closing as done or not done, switching activity through the close, cancelling, and starting from the panel.
