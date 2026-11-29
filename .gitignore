@@ -36,3 +36,6 @@ Thumbs.db
 
 # HyperFrames check reports and caches
 .hyperframes/
+
+# Working files that stay on this machine
+docs/plans/
