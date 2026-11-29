@@ -1,6 +1,6 @@
 # LifeUI
 
-LifeUI is an open-source AI coach for planning your day. It wraps a language model, running locally (Ollama or LM Studio) or through an API you choose (OpenRouter, OpenAI, Gemini and others), with tools that edit your day, a memory of what you told it, and one fixed rule: nothing changes without your confirmation. It looks things up, lays out a plan and puts each session on your calendar once you approve it. Your data stays on your machine; only the web searches you allow go out.
+LifeUI is an open-source AI coach for planning your day. It wraps a language model, running locally (Ollama or LM Studio) or through an API you choose (OpenRouter, OpenAI, Gemini and others), with tools that edit your day, a memory of what you told it, and one fixed rule: nothing changes without your confirmation. It looks things up, lays out a plan and puts each session on your calendar once you approve it. Your day, your goals and what you told it are stored on your machine. With a local model, only the web searches you allow go out; with an API, your conversations also go to the provider you chose.
 
 **[Download the desktop app](https://github.com/Felichz/life-ui/releases/latest)** (Windows, macOS, Linux) · [Website and film](https://lifeui.medanolabs.com) · [Web app](https://lifeui.medanolabs.com/app/) · [Case study](https://felix.medanolabs.com/work/lifeui/) · Built by [Felix Andersson](https://felix.medanolabs.com/)
 
